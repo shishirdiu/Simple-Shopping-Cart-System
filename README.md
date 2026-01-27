@@ -21,7 +21,11 @@ This is a basic Python project created to demonstrate the use of fundamental pro
 2. Download the `shopping_cart.py` file.
 3. Run the following command in your terminal:
    ```bash
-   python shopping_cart.py
+
+python shopping_cart.py
+
+Output
+https://github.com/shishirdiu/Simple-Shopping-Cart-System/blob/main/Screenshot%202026-01-27%20123501.png?raw=true
 
 Author
 **Shishir Sarker**
