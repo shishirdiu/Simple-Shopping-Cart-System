@@ -24,8 +24,10 @@ This is a basic Python project created to demonstrate the use of fundamental pro
 
 python shopping_cart.py
 
-Output
-https://github.com/shishirdiu/Simple-Shopping-Cart-System/blob/main/Screenshot%202026-01-27%20123501.png?raw=true
+## Output Screenshot
+
+![Program Output](https://github.com/shishirdiu/Simple-Shopping-Cart-System/blob/main/Screenshot%202026-01-27%20123501.png?raw=true)
+
 
 Author
 **Shishir Sarker**
