@@ -21,7 +21,6 @@ This is a basic Python project created to demonstrate the use of fundamental pro
 2. Download the `shopping_cart.py` file.
 3. Run the following command in your terminal:
    ```bash
-
 python shopping_cart.py
 
 ## Output Screenshot
